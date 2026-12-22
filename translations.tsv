@@ -1,0 +1,137 @@
+Інтерфейс|Interface|Oberfläche|Interface|Interfaz|Interface|Interfaccia
+Графіки|Graphs|Diagramme|Gráficos|Gráficos|Graphiques|Grafici
+Діапазони|Bands|Bänder|Bandas|Bandas|Bandes|Bande
+Індикація|Indicators|Anzeigen|Indicadores|Indicadores|Indicateurs|Indicatori
+Фон екрана|Screen background|Bildschirmhintergrund|Fundo do ecrã|Fondo de pantalla|Fond de l’écran|Sfondo dello schermo
+Фон меню|Menu background|Menühintergrund|Fundo do menu|Fondo del menú|Fond du menu|Sfondo del menu
+Панель заголовка|Header panel|Kopfzeile|Painel do título|Panel de título|Barre de titre|Barra del titolo
+Звичайна кнопка|Normal button|Normale Schaltfläche|Botão normal|Botón normal|Bouton normal|Pulsante normale
+Кнопка дії / Back|Action / Back button|Aktion / Zurück|Botão de ação / Back|Botón de acción / Back|Bouton d’action / Back|Pulsante azione / Back
+Фокус кнопки|Button focus|Schaltflächenfokus|Foco do botão|Foco del botón|Focus du bouton|Focus del pulsante
+Рамки кнопок|Button borders|Schaltflächenrahmen|Contornos dos botões|Bordes de botones|Bordures des boutons|Bordi dei pulsanti
+Акцент / фокус|Accent / focus|Akzent / Fokus|Destaque / foco|Acento / foco|Accent / focus|Accento / focus
+Основний текст|Primary text|Haupttext|Texto principal|Texto principal|Texte principal|Testo principale
+Допоміжний текст|Secondary text|Sekundärtext|Texto secundário|Texto secundario|Texte secondaire|Testo secondario
+Активний елемент|Active element|Aktives Element|Elemento ativo|Elemento activo|Élément actif|Elemento attivo
+Роздільники|Dividers|Trennlinien|Separadores|Separadores|Séparateurs|Separatori
+Фон графіка|Plot background|Diagrammhintergrund|Fundo do gráfico|Fondo del gráfico|Fond du graphique|Sfondo del grafico
+Сітка графіка|Plot grid|Diagrammraster|Grelha do gráfico|Cuadrícula del gráfico|Grille du graphique|Griglia del grafico
+Перша крива|First trace|Erste Kurve|Primeira curva|Primera curva|Première courbe|Prima curva
+Друга крива|Second trace|Zweite Kurve|Segunda curva|Segunda curva|Deuxième courbe|Seconda curva
+Memory Trace|Memory trace|Gespeicherte Kurve|Curva em memória|Curva en memoria|Courbe mémorisée|Curva in memoria
+Ручний маркер|Manual marker|Manueller Marker|Marcador manual|Marcador manual|Marqueur manuel|Marcatore manuale
+Автоматичний маркер|Automatic marker|Automatischer Marker|Marcador automático|Marcador automático|Marqueur automatique|Marcatore automatico
+Заливка діапазону|Band fill|Bandfüllung|Preenchimento da banda|Relleno de banda|Remplissage de bande|Riempimento banda
+Назва діапазону|Band name|Bandname|Nome da banda|Nombre de banda|Nom de bande|Nome della banda
+Лінія SWR Limit|SWR limit line|SWR-Grenzlinie|Linha de limite SWR|Línea de límite SWR|Ligne de limite ROS|Linea limite ROS
+Фон підказки|Hint background|Hinweishintergrund|Fundo da sugestão|Fondo de ayuda|Fond de l’aide|Sfondo suggerimento
+Затемнення інформації, %|Overlay opacity, %|Deckkraft der Einblendung, %|Opacidade da sobreposição, %|Opacidad de la superposición, %|Opacité de la superposition, %|Opacità della sovrapposizione, %
+Вибраний — фон|Selected — background|Ausgewählt — Hintergrund|Selecionado — fundo|Seleccionado — fondo|Sélectionné — fond|Selezionato — sfondo
+Вибраний — текст|Selected — text|Ausgewählt — Text|Selecionado — texto|Seleccionado — texto|Sélectionné — texte|Selezionato — testo
+Невибраний — фон|Unselected — background|Nicht ausgewählt — Hintergrund|Não selecionado — fundo|No seleccionado — fondo|Non sélectionné — fond|Non selezionato — sfondo
+Невибраний — текст|Unselected — text|Nicht ausgewählt — Text|Não selecionado — texto|No seleccionado — texto|Non sélectionné — texte|Non selezionato — testo
+Рядок сканування|Scanning row|Scanzeile|Linha em varrimento|Fila en exploración|Ligne en balayage|Riga in scansione
+Вибраний рядок Multi Band|Selected Multi Band row|Ausgewählte Multi-Band-Zeile|Linha Multi Band selecionada|Fila Multi Band seleccionada|Ligne Multi Band sélectionnée|Riga Multi Band selezionata
+КСХ: добрий|SWR: good|SWR: gut|ROE: boa|ROE: buena|ROS : bon|ROS: buono
+КСХ: середній|SWR: moderate|SWR: mittel|ROE: moderada|ROE: moderada|ROS : moyen|ROS: medio
+КСХ: поганий|SWR: poor|SWR: schlecht|ROE: má|ROE: mala|ROS : mauvais|ROS: scarso
+Заповнений сегмент КСХ|Filled SWR segment|Gefülltes SWR-Segment|Segmento ROE preenchido|Segmento ROE relleno|Segment ROS rempli|Segmento ROS pieno
+Батарея: нормальна|Battery: normal|Akku: normal|Bateria: normal|Batería: normal|Batterie : normale|Batteria: normale
+Батарея: низький заряд|Battery: low|Akku: niedrig|Bateria: carga baixa|Batería: carga baja|Batterie : faible|Batteria: carica bassa
+Мова|Language|Sprache|Idioma|Idioma|Langue|Lingua
+Новий|New|Neu|Novo|Nuevo|Nouveau|Nuovo
+Відкрити…|Open…|Öffnen…|Abrir…|Abrir…|Ouvrir…|Apri…
+Зберегти|Save|Speichern|Guardar|Guardar|Enregistrer|Salva
+Зберегти як…|Save as…|Speichern unter…|Guardar como…|Guardar como…|Enregistrer sous…|Salva come…
+Редагована тема|Editing theme|Bearbeitete Palette|Tema em edição|Tema en edición|Thème à modifier|Tema in modifica
+Копія|Duplicate|Kopieren|Duplicar|Duplicar|Dupliquer|Duplica
+Назва|Name|Name|Nome|Nombre|Nom|Nome
+Видалити|Delete|Löschen|Eliminar|Eliminar|Supprimer|Elimina
+Зробити активною на SD|Set active on SD|Auf SD aktivieren|Ativar no cartão SD|Activar en SD|Activer sur la carte SD|Attiva su SD
+Пошук|Search|Suche|Pesquisar|Buscar|Rechercher|Cerca
+Колір / параметр|Colour / parameter|Farbe / Parameter|Cor / parâmetro|Color / parámetro|Couleur / paramètre|Colore / parametro
+Значення|Value|Wert|Valor|Valor|Valeur|Valore
+Редагування параметра|Edit parameter|Parameter bearbeiten|Editar parâmetro|Editar parámetro|Modifier le paramètre|Modifica parametro
+Палітра…|Colour picker…|Farbauswahl…|Escolher cor…|Elegir color…|Choisir la couleur…|Scegli colore…
+Скинути параметр до Breeze Default|Reset parameter to Breeze Default|Parameter auf Breeze-Standard setzen|Repor parâmetro Breeze Default|Restablecer parámetro Breeze Default|Rétablir le paramètre Breeze Default|Ripristina parametro Breeze Default
+Відновити всю тему до початкової|Restore original theme|Originalpalette wiederherstellen|Repor tema original|Restaurar tema original|Rétablir le thème d’origine|Ripristina tema originale
+Екран H4|H4 screen|H4-Bildschirm|Ecrã H4|Pantalla H4|Écran H4|Schermo H4
+Стан екрана (демонстраційні дані)|Screen state (demo data)|Bildschirmzustand (Demodaten)|Estado do ecrã (dados de demonstração)|Estado de pantalla (datos de ejemplo)|État de l’écran (données de démo)|Stato dello schermo (dati demo)
+Батарея 8%|Battery 8%|Akku 8 %|Bateria 8%|Batería 8%|Batterie 8 %|Batteria 8%
+Клік по макету:|Preview click:|Vorschauklick:|Clique na pré-visualização:|Clic en vista previa:|Clic sur l’aperçu :|Clic sull’anteprima:
+Вибрати колір|Select colour|Farbe wählen|Selecionar cor|Seleccionar color|Sélectionner la couleur|Seleziona colore
+Перемикати Bands|Toggle bands|Bänder umschalten|Alternar bandas|Alternar bandas|Basculer les bandes|Attiva/disattiva bande
+Подвійний клік — палітра; ПКМ — ролі|Double-click: colours; right-click: roles|Doppelklick: Farben; Rechtsklick: Rollen|Duplo clique: cores; clique direito: funções|Doble clic: colores; clic derecho: funciones|Double-clic : couleurs ; clic droit : rôles|Doppio clic: colori; clic destro: ruoli
+Активна: {name}|Active: {name}|Aktiv: {name}|Ativo: {name}|Activo: {name}|Actif : {name}|Attivo: {name}
+Незбережені зміни|Unsaved changes|Ungespeicherte Änderungen|Alterações não guardadas|Cambios sin guardar|Modifications non enregistrées|Modifiche non salvate
+Новий themes.ini|New themes.ini|Neue themes.ini|Novo themes.ini|Nuevo themes.ini|Nouveau themes.ini|Nuovo themes.ini
+Тем: {count}|Themes: {count}|Themen: {count}|Temas: {count}|Temas: {count}|Thèmes : {count}|Temi: {count}
+Некоректне значення|Invalid value|Ungültiger Wert|Valor inválido|Valor no válido|Valeur non valide|Valore non valido
+Затемнення|Opacity|Deckkraft|Opacidade|Opacidad|Opacité|Opacità
+Відновити|Restore|Wiederherstellen|Repor|Restaurar|Rétablir|Ripristina
+Відновити кольори {name}?|Restore colours of {name}?|Farben von {name} wiederherstellen?|Repor as cores de {name}?|¿Restaurar los colores de {name}?|Rétablir les couleurs de {name} ?|Ripristinare i colori di {name}?
+Breeze {version} — наближена реконструкція за кодом|Breeze {version} — approximate reconstruction from code|Breeze {version} — näherungsweise Rekonstruktion aus dem Code|Breeze {version} — reconstrução aproximada a partir do código|Breeze {version} — reconstrucción aproximada del código|Breeze {version} — reconstitution approximative du code|Breeze {version} — ricostruzione approssimativa dal codice
+Попередній дизайн — ще не реалізований у прошивці|Design preview — not yet implemented in firmware|Entwurf — noch nicht in der Firmware umgesetzt|Pré-visualização — ainda não implementada no firmware|Diseño preliminar — aún no implementado en el firmware|Maquette — pas encore implémentée dans le firmware|Anteprima — non ancora implementata nel firmware
+Назва (1–23 латинські літери, цифри, пробіл, _ або -):|Name (1–23 ASCII letters, digits, spaces, _ or -):|Name (1–23 ASCII-Buchstaben, Ziffern, Leerzeichen, _ oder -):|Nome (1–23 letras ASCII, algarismos, espaços, _ ou -):|Nombre (1–23 letras ASCII, dígitos, espacios, _ o -):|Nom (1–23 lettres ASCII, chiffres, espaces, _ ou -) :|Nome (1–23 lettere ASCII, cifre, spazi, _ o -):
+Некоректна або вже існує.|Invalid or already exists.|Ungültig oder bereits vorhanden.|Inválido ou já existente.|No válido o ya existente.|Non valide ou déjà existant.|Non valido o già esistente.
+Копіювати тему|Duplicate theme|Thema kopieren|Duplicar tema|Duplicar tema|Dupliquer le thème|Duplica tema
+Перейменувати тему|Rename theme|Thema umbenennen|Mudar o nome do tema|Cambiar nombre del tema|Renommer le thème|Rinomina tema
+Теми|Themes|Themen|Temas|Temas|Thèmes|Temi
+Потрібна хоча б одна тема.|At least one theme is required.|Mindestens ein Thema ist erforderlich.|É necessário pelo menos um tema.|Se requiere al menos un tema.|Au moins un thème est nécessaire.|È necessario almeno un tema.
+Видалити тему {name}?|Delete theme {name}?|Thema {name} löschen?|Eliminar o tema {name}?|¿Eliminar el tema {name}?|Supprimer le thème {name} ?|Eliminare il tema {name}?
+Зберегти зміни?|Save changes?|Änderungen speichern?|Guardar alterações?|¿Guardar los cambios?|Enregistrer les modifications ?|Salvare le modifiche?
+Усі файли|All files|Alle Dateien|Todos os ficheiros|Todos los archivos|Tous les fichiers|Tutti i file
+Помилка читання|Read error|Lesefehler|Erro de leitura|Error de lectura|Erreur de lecture|Errore di lettura
+Помилка запису|Write error|Schreibfehler|Erro de escrita|Error de escritura|Erreur d’écriture|Errore di scrittura
+Затемнення: ціле число від 0 до 100.|Opacity: integer from 0 to 100.|Deckkraft: Ganzzahl von 0 bis 100.|Opacidade: número inteiro de 0 a 100.|Opacidad: número entero de 0 a 100.|Opacité : nombre entier de 0 à 100.|Opacità: numero intero da 0 a 100.
+{key}: потрібний формат #RRGGBB.|{key}: #RRGGBB format required.|{key}: Format #RRGGBB erforderlich.|{key}: é necessário o formato #RRGGBB.|{key}: se requiere el formato #RRGGBB.|{key} : format #RRGGBB requis.|{key}: formato #RRGGBB richiesto.
+Очікується перший рядок {header}. Несумісний файл не змінено.|Expected first line {header}. Incompatible file was not changed.|Erwartete erste Zeile: {header}. Inkompatible Datei nicht verändert.|Primeira linha esperada: {header}. O ficheiro incompatível não foi alterado.|Se esperaba la primera línea {header}. No se modificó el archivo incompatible.|Première ligne attendue : {header}. Le fichier incompatible n’a pas été modifié.|Prima riga prevista: {header}. Il file incompatibile non è stato modificato.
+Секція DEFAULT не підтримується.|DEFAULT section is not supported.|Abschnitt DEFAULT wird nicht unterstützt.|A secção DEFAULT não é suportada.|No se admite la sección DEFAULT.|La section DEFAULT n’est pas prise en charge.|La sezione DEFAULT non è supportata.
+Відсутня секція [settings].|Missing [settings] section.|Abschnitt [settings] fehlt.|Falta a secção [settings].|Falta la sección [settings].|Section [settings] manquante.|Sezione [settings] mancante.
+Некоректна назва теми: {name}|Invalid theme name: {name}|Ungültiger Themenname: {name}|Nome de tema inválido: {name}|Nombre de tema no válido: {name}|Nom de thème non valide : {name}|Nome tema non valido: {name}
+Назви тем мають бути унікальні.|Theme names must be unique.|Themennamen müssen eindeutig sein.|Os nomes dos temas têm de ser únicos.|Los nombres de temas deben ser únicos.|Les noms de thèmes doivent être uniques.|I nomi dei temi devono essere univoci.
+У файлі немає тем.|No themes in the file.|Keine Themen in der Datei.|Não existem temas no ficheiro.|No hay temas en el archivo.|Aucun thème dans le fichier.|Nessun tema nel file.
+Активна тема відсутня.|Active theme is missing.|Aktives Thema fehlt.|Falta o tema ativo.|Falta el tema activo.|Thème actif manquant.|Tema attivo mancante.
+Некоректна назва теми.|Invalid theme name.|Ungültiger Themenname.|Nome de tema inválido.|Nombre de tema no válido.|Nom de thème non valide.|Nome tema non valido.
+Помилка збереження мови|Could not save language|Sprache konnte nicht gespeichert werden|Não foi possível guardar o idioma|No se pudo guardar el idioma|Impossible d’enregistrer la langue|Impossibile salvare la lingua
+Measurements|Measurements|Messungen|Medições|Mediciones|Mesures|Misure
+Antenna SWR — menu|Antenna SWR — menu|Antennen-SWR — Menü|ROE da antena — menu|ROE de antena — menú|ROS antenne — menu|ROS antenna — menu
+Antenna Tune|Antenna tuning|Antennenabstimmung|Afinação da antena|Ajuste de antena|Réglage d’antenne|Accordatura antenna
+Multi Band SWR|Multi-band SWR|Mehrband-SWR|ROE multibanda|ROE multibanda|ROS multibande|ROS multibanda
+Band range|Band range|Bandbereich|Intervalo de bandas|Rango de bandas|Plage de bandes|Intervallo di bande
+Select bands — нові кольори|Select bands — new colours|Bänder wählen — neue Farben|Selecionar bandas — novas cores|Seleccionar bandas — nuevos colores|Sélection des bandes — nouvelles couleurs|Selezione bande — nuovi colori
+Calibration|Calibration|Kalibrierung|Calibração|Calibración|Étalonnage|Calibrazione
+Settings|Settings|Einstellungen|Definições|Ajustes|Paramètres|Impostazioni
+Reset|Reset|Zurücksetzen|Repor|Restablecer|Réinitialiser|Ripristina
+Frequency keypad|Frequency keypad|Frequenztastatur|Teclado de frequência|Teclado de frecuencia|Clavier de fréquence|Tastiera frequenza
+USB connected|USB connected|USB verbunden|USB ligado|USB conectado|USB connecté|USB collegato
+Frequency Response — menu|Frequency Response — menu|Frequenzgang — Menü|Resposta em frequência — menu|Respuesta en frecuencia — menú|Réponse en fréquence — menu|Risposta in frequenza — menu
+Frequency Response — plot|Frequency Response — plot|Frequenzgang — Diagramm|Resposta em frequência — gráfico|Respuesta en frecuencia — gráfico|Réponse en fréquence — graphique|Risposta in frequenza — grafico
+Theme|Theme|Thema|Tema|Tema|Thème|Tema
+Graph|Graph|Diagramm|Gráfico|Gráfico|Graphique|Grafico
+Analysis|Analysis|Analyse|Análise|Análisis|Analyse|Analisi
+Memory|Memory|Speicher|Memória|Memoria|Mémoire|Memoria
+Good|Good|Gut|Boa|Buena|Bon|Buono
+Mid|Moderate|Mittel|Moderada|Moderada|Moyen|Medio
+Bad|Poor|Schlecht|Má|Mala|Mauvais|Scarso
+Fit|Fit|Einpassen|Ajustar|Ajustar|Adapter|Adatta
+Empty|Empty|Leer|Vazia|Vacía|Vide|Vuota
+Наступний крок — фон|Next step — background|Nächster Schritt — Hintergrund|Próxima etapa — fundo|Siguiente paso — fondo|Étape suivante — fond|Passaggio successivo — sfondo
+Наступний крок — текст|Next step — text|Nächster Schritt — Text|Próxima etapa — texto|Siguiente paso — texto|Étape suivante — texte|Passaggio successivo — testo
+SOLT Calibration|SOLT Calibration|SOLT-Kalibrierung|Calibração SOLT|Calibración SOLT|Étalonnage SOLT|Calibrazione SOLT
+Select bands|Select bands|Bänder wählen|Selecionar bandas|Seleccionar bandas|Choisir les bandes|Seleziona bande
+Antenna analysis|Antenna analysis|Antennenanalyse|Análise de antena|Análisis de antena|Analyse d’antenne|Analisi antenna
+Scale|Scale|Skala|Escala|Escala|Échelle|Scala
+Cable tools|Cable tools|Kabelwerkzeuge|Ferramentas de cabos|Herramientas de cable|Outils câble|Strumenti cavo
+Cable Analysis|Cable Analysis|Kabelanalyse|Análise de cabos|Análisis de cable|Analyse du câble|Analisi cavo
+Cable Loss|Cable Loss|Kabeldämpfung|Perda no cabo|Pérdida del cable|Pertes du câble|Perdita cavo
+Cable TDR|Cable TDR|Kabel-TDR|TDR de cabo|TDR de cable|TDR du câble|TDR cavo
+LC Meter|LC Meter|LC-Messgerät|Medidor LC|Medidor LC|Mesure LC|Misuratore LC
+Calibration steps|Calibration steps|Kalibrierschritte|Etapas de calibração|Pasos de calibración|Étapes d’étalonnage|Passi di calibrazione
+Load calibration|Load calibration|Kalibrierung laden|Carregar calibração|Cargar calibración|Charger l’étalonnage|Carica calibrazione
+Sweep|Sweep|Sweep|Varrimento|Barrido|Balayage|Scansione
+About|About|Info|Acerca de|Acerca de|À propos|Informazioni
+Length|Length|Länge|Comprimento|Longitud|Longueur|Lunghezza
+Details|Details|Details|Detalhes|Detalles|Détails|Dettagli
+Показати на екрані|Show example|Beispiel anzeigen|Ver exemplo|Ver ejemplo|Voir un exemple|Mostra esempio
+Перевищено обмеження H4|Invalid H4 file. Maximum 64 KiB, 127 bytes per line and no NUL bytes.|Ungültige H4-Datei. Höchstens 64 KiB, 127 Bytes pro Zeile, keine NUL-Zeichen.|Ficheiro H4 inválido. Máximo de 64 KiB, 127 bytes por linha, sem NUL.|Archivo H4 no válido. Máximo 64 KiB, 127 bytes por línea, sin NUL.|Fichier H4 invalide. Maximum 64 Kio, 127 octets par ligne, sans NUL.|File H4 non valido. Massimo 64 KiB, 127 byte per riga, senza NUL.
