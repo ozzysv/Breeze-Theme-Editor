@@ -88,3 +88,7 @@ The editor includes **28 screen layouts, 55 preview states and 42 adjustable par
 | Interface languages | Ukrainian, English, German, Portuguese (Portugal), Spanish, French and Italian |
 
 The editor remembers the interface language separately from the H4 theme file.
+
+## License
+
+Breeze Theme Editor is licensed under the [GNU General Public License, version 3](LICENSE) (GPL-3.0-only).
